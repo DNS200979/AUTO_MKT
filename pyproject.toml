@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
   "alembic>=1.16,<2",
-  "cryptography>=50,<51",
+  "cryptography>=50,<52",
   "fastapi>=0.116,<1",
   "httpx>=0.28,<1",
   "pydantic[email]>=2.11,<3",
